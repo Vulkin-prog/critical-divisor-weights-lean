@@ -1,0 +1,389 @@
+[
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/main.tex",
+    "start": 68,
+    "end": 80,
+    "labels": [
+      "th:square",
+      "eq:decay",
+      "eq:balance"
+    ],
+    "caption": "Localisation and compensation",
+    "refs": [
+      "sec:count",
+      "eq:directional",
+      "eq:decay"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "4e9b5d30c84ece546590135428e78ec57d988ca90dbbe9136cd8ed8035de4cf5"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/localisation.tex",
+    "start": 10,
+    "end": 16,
+    "labels": [
+      "lem:compact"
+    ],
+    "caption": "Two frequency bounds",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 4,
+    "number": "Lemma 2.1",
+    "sha256": "dd1883e34c2ad855bd570ec83f576f350fc64b7a681761a550f619a584ecd820"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/localisation.tex",
+    "start": 37,
+    "end": 43,
+    "labels": [
+      "lem:sieve"
+    ],
+    "caption": "Sieve estimate with a prescribed divisor",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 5,
+    "number": "Lemma 2.2",
+    "sha256": "efb8d7fc8d29a7b13f30071818d3c1588a0f61c13334f0f376d408e0654056a0"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/localisation.tex",
+    "start": 75,
+    "end": 80,
+    "labels": [
+      "lem:models",
+      "eq:model"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 6,
+    "number": "Lemma 3.1",
+    "sha256": "ea9294a0a89df93be4fbd0218755bff1fe6f5feb6792084dc70f980aa8a0a180"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/dispersion.tex",
+    "start": 4,
+    "end": 17,
+    "labels": [
+      "lem:reciprocal",
+      "eq:fourth",
+      "eq:recip"
+    ],
+    "caption": "Two estimates for the same reciprocal sum",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 8,
+    "number": "Lemma 3.2",
+    "sha256": "14a82fd8a7d5e193097a3e0019d32dc340e303d1e9b49e7386e2d12868685931"
+  },
+  {
+    "env": "proposition",
+    "source": "critical-divisor-weights/dispersion.tex",
+    "start": 34,
+    "end": 36,
+    "labels": [
+      "prop:cornercut"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:measure"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 9,
+    "number": "Proposition 3.3",
+    "sha256": "fbfbc9b3d59b9b8939a9d0f63cd831f64643b0b8aefeeb01003bbe41aa0d3c91"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/localisation.tex",
+    "start": 162,
+    "end": 164,
+    "labels": [
+      "cor:grid"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 12,
+    "number": "Corollary 3.4",
+    "sha256": "c14b24f2e8d249c8fe2da0310301073a5f866a8b58b043571d00e27c1e3793b8"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/localisation.tex",
+    "start": 169,
+    "end": 190,
+    "labels": [
+      "cor:bomb"
+    ],
+    "caption": "The three ranges of orders",
+    "refs": [
+      "th:square"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 12,
+    "number": "Corollary 3.5",
+    "sha256": "0e7a8e70a2d987e6a90e58c9141e4f32b655a0b386cbbbebe861fb83c854e63c"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 4,
+    "end": 10,
+    "labels": [
+      "lem:reflection"
+    ],
+    "caption": "",
+    "refs": [
+      "th:square"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 13,
+    "number": "Lemma 4.1",
+    "sha256": "04b0c789ef793208032f760c43b70470baa6f090a6b91ad9a91ea849ac7675d8"
+  },
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 17,
+    "end": 23,
+    "labels": [
+      "th:corner",
+      "eq:corner"
+    ],
+    "caption": "One coefficient at the corner",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 13,
+    "number": "Theorem 4.2",
+    "sha256": "23553aa01d955c039880ff3c00c86632e46ca063139c7075f5c417bcb5c5176e"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 40,
+    "end": 42,
+    "labels": [
+      "cor:opposite"
+    ],
+    "caption": "Identification by opposite signs",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 14,
+    "number": "Corollary 4.3",
+    "sha256": "1fd40561abb127a65442fcef4dd80893232f1373d850d06dc7543b5b6bd4e712"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 51,
+    "end": 54,
+    "labels": [
+      "lem:moments"
+    ],
+    "caption": "Support from moments",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 14,
+    "number": "Lemma 5.1",
+    "sha256": "44e25acb50c9e68c08be9dadd6ceb7a4769db86a5ad63da55a1ff9bf2127602f"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 66,
+    "end": 72,
+    "labels": [
+      "cor:anchor"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 15,
+    "number": "Corollary 5.2",
+    "sha256": "97e5f3e95180180066ba956e81c4505f04aeecaee7504a42200683311bca9a02"
+  },
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 87,
+    "end": 94,
+    "labels": [
+      "th:direction"
+    ],
+    "caption": "The decay rate in a thin strip",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 15,
+    "number": "Theorem 5.3",
+    "sha256": "021eaeba7056c55114bc56ddee1ac6c1afdf823e833b5d4d49c0e390d3864b6d"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 110,
+    "end": 112,
+    "labels": [
+      "cor:strip"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:corner"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 16,
+    "number": "Corollary 5.4",
+    "sha256": "3be1e5ee71c5aab2591bff6af1595141c66e2cdaea790bd6b2b724661a0e3829"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/observations.tex",
+    "start": 123,
+    "end": 130,
+    "labels": [
+      "cor:diagopp"
+    ],
+    "caption": "An opposite-sign diagonal criterion",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 16,
+    "number": "Corollary 5.5",
+    "sha256": "28914bcec1a953ec39bea4791973adc293c188ab35e05d29a290ada6b1c2a6e9"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/anchored.tex",
+    "start": 11,
+    "end": 18,
+    "labels": [
+      "lem:boundary",
+      "eq:boundary"
+    ],
+    "caption": "Local test at the half level",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 17,
+    "number": "Lemma 5.6",
+    "sha256": "2b9b6c9a1b3ed57e568bf08183d27c60a61d02574201315ef20cde1042a86b06"
+  },
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/anchored.tex",
+    "start": 63,
+    "end": 72,
+    "labels": [
+      "th:anchored",
+      "eq:anchored-recovery"
+    ],
+    "caption": "The prime defect from even Fourier observations",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 19,
+    "number": "Theorem 5.7",
+    "sha256": "2c4d42ca87ea02cf9907cb24acdd5ab0ce1174298ffa97be400f8cc760fc1221"
+  },
+  {
+    "env": "proposition",
+    "source": "critical-divisor-weights/columns.tex",
+    "start": 13,
+    "end": 24,
+    "labels": [
+      "prop:physical",
+      "eq:rows"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:rows"
+    ],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 21,
+    "number": "Proposition 6.1",
+    "sha256": "5889592470a06486f23acab348c4ed9c044050a6fb1050d79485766427610b66"
+  },
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/quartic.tex",
+    "start": 13,
+    "end": 28,
+    "labels": [
+      "th:quartic",
+      "eq:fifth",
+      "eq:signs",
+      "eq:finiteprobes"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 23,
+    "number": "Theorem 7.1",
+    "sha256": "074bd30b9474eaa936ed563e71655555041576f98c293c50ed7fc3d8984f2aa4"
+  },
+  {
+    "env": "lemma",
+    "source": "critical-divisor-weights/quartic.tex",
+    "start": 38,
+    "end": 40,
+    "labels": [
+      "lem:may"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 24,
+    "number": "Lemma 7.2",
+    "sha256": "8d2c63a1e752c955305b85ed4f11e881662d0b3a47be76e232e5248c6c882e4b"
+  },
+  {
+    "env": "theorem",
+    "source": "critical-divisor-weights/realdata.tex",
+    "start": 10,
+    "end": 19,
+    "labels": [
+      "th:real"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 26,
+    "number": "Theorem A.1",
+    "sha256": "7bcddf5b71fac3ca66985e82ea257263a94235e793376b5b3372e50e34ef1e72"
+  },
+  {
+    "env": "proposition",
+    "source": "critical-divisor-weights/realdata.tex",
+    "start": 61,
+    "end": 72,
+    "labels": [
+      "prop:noise",
+      "eq:separate-noise"
+    ],
+    "caption": "Errors in the additional real observations",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 28,
+    "number": "Proposition A.2",
+    "sha256": "bce468c74fafd1b4eccdc7a4e5fc263f81afae77f94ad1694e56f41859ea5bcd"
+  },
+  {
+    "env": "corollary",
+    "source": "critical-divisor-weights/realdata.tex",
+    "start": 105,
+    "end": 107,
+    "labels": [
+      "cor:combined-rate"
+    ],
+    "caption": "Sharpness for one exact combined observation",
+    "refs": [],
+    "pdf": "Critical_Divisor_Weights.pdf",
+    "page": 29,
+    "number": "Corollary A.3",
+    "sha256": "2888b65efa4e750c6950bf52c7a4ce2ad06018d128936cd397e512b159976daa"
+  }
+]

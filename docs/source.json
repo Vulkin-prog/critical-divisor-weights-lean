@@ -1,0 +1,25 @@
+{
+  "id": 24578863,
+  "title": "Critical divisor weights and the localisation of parity defects",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578863",
+  "conceptdoi": "10.5281/zenodo.24578862",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Critical_Divisor_Weights.pdf",
+      "url": "https://zenodo.org/api/records/24578863/files/Critical_Divisor_Weights.pdf/content",
+      "size": 604465,
+      "checksum": "md5:060bba093f040068a006db9971f542a4",
+      "sha256": "27ca5ec099dd765f569f69e4f60d9f1050cefdd4c22cffa2f5b5ea57bc2e61d0"
+    },
+    {
+      "filename": "Critical_Divisor_Weights_sources.zip",
+      "url": "https://zenodo.org/api/records/24578863/files/Critical_Divisor_Weights_sources.zip/content",
+      "size": 63363,
+      "checksum": "md5:7a71e77ba7c38f79eb6242c58d80c67e",
+      "sha256": "304a297c8279c8bcb8bffbf45084aa098437ee4e974ee8adcfff2457512b43b6"
+    }
+  ]
+}
