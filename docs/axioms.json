@@ -1,0 +1,3077 @@
+{
+  "DivisorWeights.H": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.Results.W_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.all_degrees": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.beta_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.body_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.body_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.certified_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.channel_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.collapse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.constellation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.corner_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.critical_slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.direct_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.direct_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.direct_orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.directional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.divide_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.divide_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.dyadic_fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.dyadic_initial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.eleven": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.exact_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.exact_mixture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.exists_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.factored_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.first_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.first_gap_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.forced_design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.forced_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.four_profiles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.four_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gap_equation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gap_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gaussian_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gaussian_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gaussian_miss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gaussian_normalization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.gaussian_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.grouped_counts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.grouped_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.grouped_identities": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.grouped_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.grouped_orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.growth_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.hermite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.hermite_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.initial_zeros": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.interior_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.isolate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.jet_independence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.jet_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.leading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.lift_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.low_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.marked_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.moment_recurrence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.monomial_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.moving_probes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.optimal_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.optimal_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.optimality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.pair_design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.polygon_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.probe_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.quartic_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.radical_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.rate_attained": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.rate_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.remove_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.response_independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.response_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.rise_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.row_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.rule_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.rule_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.shift_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.shift_rise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.sieve_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.sieve_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.sign_progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.sign_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.slope_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.smooth_factorization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.smooth_reflect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.split_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.stationary_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.stationary_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.sum_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.tail_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.test_derivatives": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.test_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.test_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.total_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.trace_affine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.unconditional_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.unique_ordered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.unique_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.volume_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.weights_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.window_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.Results.worst_case": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.W": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.W_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.all_degrees": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scores.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.at_minus_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Normalization.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.at_origin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Normalization.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.available_mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mass.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.badSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.below": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.beta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.beta_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Optimal.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.body": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.body_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Body.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.body_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Body.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.certified_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Certificate.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.channel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.channel_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Profiles.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.collapse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Corner.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.combine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.compare_gaps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Uniqueness.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.compare_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Uniqueness.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Certificate.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.constellation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scores.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.contentLog": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.content_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.content_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.content_rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.coprime_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Progression.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.core": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.core_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.core_four_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Orientation.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.core_pair_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Orientation.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.core_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.core_zero_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.corner_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Profiles.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.correct_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Perturb.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.critical_slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Slice.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.degree_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Factorials.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.derivative_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sharp.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.diagonal_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Support.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.direct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.directDyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.direct_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Quartic.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.direct_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mass.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.direct_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Lower.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.direct_orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Orientation.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.directional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Minimum.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.divide_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/DoubleRoots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.divide_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/DoubleRoots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.dyadic_fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Dyads.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.dyadic_initial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Dyads.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.eleven": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Orientation.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.exact_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scores.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.exact_mixture": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scales.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.exists_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Existence.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.factored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.factored_coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Quartic.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.first_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.first_gap_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.forced_design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rigidity.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.forced_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.forms": {
+    "axioms": [],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.four_content": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mass.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.four_omega": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.four_profiles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Profiles.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.four_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.gap_equation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rigidity.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gap_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gap_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Roots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gaussian": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.gaussian_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gaussian_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gaussian_miss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gaussian_normalization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Normalization.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.gaussian_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.groupedDyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.grouped_counts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.grouped_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Quartic.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.grouped_identities": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "DivisorWeights/Progression.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.grouped_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Lower.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.grouped_orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Orientation.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.growth_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scales.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.hermite": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Hermite.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.hermite_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/DoubleRoots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.initial_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Derivatives.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.initial_zeros": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Quartic.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.interior_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Simplex.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.inverse_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Perturb.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.isolate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rigidity.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.isolated_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rigidity.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.iterated_polynomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sharp.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.jet_independence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Response.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.jet_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Existence.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.jet_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.keep_constant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.leading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.liftWeights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.lift_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.lift_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Laguerre.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.low_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Normalization.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.margin_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scores.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.marked_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.matrix_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Perturb.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.moment_recurrence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Factorials.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.monomial_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.moving_probes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Probes.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.next_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.next_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Derivatives.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.objective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.objective_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Simplex.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.omegaCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.omega_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.omega_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Counting.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.optimal_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Existence.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.optimal_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Optimal.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.optimality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Optimal.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Form.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.oriented_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Lower.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.pair_content": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mass.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.pair_design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Optimal.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.pair_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mass.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.piece": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.piece_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Hermite.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.piece_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Hermite.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.piece_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Hermite.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.poch_minus_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Normalization.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.polygon": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.polygon_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Support.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.polygon_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Support.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.positiveSeries": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.positive_index": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Dyads.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.positive_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Body.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.positive_tails": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Body.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.probeCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.probeCost_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Probes.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.probeCost_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Probes.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.probe_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sharp.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.product_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Progression.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.quartic_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Probes.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.radical_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Reflection.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.rate_attained": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Minimum.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rate_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Minimum.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rate_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Minimum.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.reduced": {
+    "axioms": [],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.reflect_exp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.remove_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Lower.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.remove_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Hermite.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.response": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.response_independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Response.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.response_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Response.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.retain_left": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.retain_tails": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rhsNode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.rise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.rise_monic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Factorials.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rise_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Roots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rise_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Roots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.roughTuples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.row_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Interaction.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.rule_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rule_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rule_jet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rule_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.rule_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rule.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.scaled_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Probes.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.scaled_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Perturb.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.second_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/HighMoments.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.seed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Simplex.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.selected_column": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Scales.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Support.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.seriesExp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.seriesTail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.shift_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Differences.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.shift_grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Roots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.shift_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Differences.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.shift_rise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Roots.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.shift_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Differences.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.side_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Support.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.sieve_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sieve.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.sieve_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sieve.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.signFour": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.sign_progression": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Progression.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.sign_reflection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Reflection.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.signedCoeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.signedPrimitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.slice_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Slice.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.slice_maximum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Slice.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.slope_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Rigidity.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.slow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.smooth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.smooth_factorization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.smooth_reflect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.some_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Sharp.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.split_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Profiles.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.square_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Simplex.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.stationary_jets": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Stationary.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.stationary_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Stationary.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.sum_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Trace.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.tail_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/EulerSeries.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.tail_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Mark.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.test_derivatives": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Derivatives.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.test_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Derivatives.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.test_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Derivatives.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.tolerance_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Noise.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.top_nodes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Factorials.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.total_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Noise.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.total_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Quartic.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.trace_affine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Corner.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.trace_infty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Corner.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.trace_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Corner.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Factorials.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.unconditional_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Minimum.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.unique_ordered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Uniqueness.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.unique_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Uniqueness.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.volume_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Interaction.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.weights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.weights_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Stationary.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/BasisData.lean",
+    "kind": "def"
+  },
+  "DivisorWeights.window_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Dyads.lean",
+    "kind": "theorem"
+  },
+  "DivisorWeights.worst_case": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "DivisorWeights/Noise.lean",
+    "kind": "theorem"
+  }
+}

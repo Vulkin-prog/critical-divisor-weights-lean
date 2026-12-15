@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: Critical divisor weights and optimal real smoothings
+  description: Corner rigidity, exact quartic Euler series, signed sieve reduction, sharp moving probes
+    and optimal Hermite nodes with simultaneous lower certificates.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.CA
+  - math.NA
+sources:
+- title: Critical divisor weights and the localisation of parity defects
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578863
+  type: paper
+  relationship: formalizes
+  location: Theorem 1.1, Section 4, Theorem 7.1 and Appendix A.
+  note: Partial. The new optimization and finite Taylor identities are proved. Distribution extraction,
+    the sieve estimates and analytic reconstruction are not asserted as Lean theorems.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Prove analytic and finite algebraic steps, investigate optimal real probes and identify
+      precisely the remaining analytic inputs.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Compared with the deposition and independently checked finite numerical examples. See docs/findings.md
+    for proof scope and the proposed extensions.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The formal series and the real and complex derivatives are distinguished throughout.
+  - The inverse result for several separate observations takes the asymptotic matrix expansion as a hypothesis.
+  - The support theorem enters only through its polygon. The moment equations supply the Gaussian quadrature
+    hypothesis.
+  - The positive lower bounds for both quartic sums depend on the count and signed remainder in sieve_transfer.
