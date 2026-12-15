@@ -2,6 +2,8 @@
 
 Lean 4 companion to [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.24578863). **Partial formalisation.** The analytic localisation theorem is still open in this project. The [coverage and research log](docs/findings.md) distinguishes the new theorems, finite reductions and outstanding inputs. The [concordance](docs/concordance.md) locates all 24 source statements.
 
+Read the [seven-page research note](docs/optimal-recovery.pdf) or its [LaTeX source](docs/optimal-recovery.tex) for the proposed minimax theorem, a comparison at two locations and the scope of the analytic argument.
+
 * [Optimal tests](DivisorWeights/Optimal.lean) attain first nonzero odd derivative **4d + 1** with d positive real samples. The bound is sharp even for signed weights. The [equations](DivisorWeights/Rigidity.lean) characterise the optimal nodes. A [comparison principle](DivisorWeights/Certificate.lean) gives rigorous error bars.
 * [Moment formulation](DivisorWeights/Laguerre.lean) proves the exact order, normalisation and noise bound of the original rule from finite quadrature equations. [Exact mixture](DivisorWeights/Scales.lean) gives the algebra needed to hide several exact readings simultaneously.
 * [Dyadic identity](DivisorWeights/Dyads.lean) proves the Taylor identity for every real X > 1. [Sieve reduction](DivisorWeights/Sieve.lean) isolates the two outstanding arithmetic estimates. [Moving probes](DivisorWeights/Probes.lean) and [sharpness](DivisorWeights/Sharp.lean) give the exact weighted difference constant.

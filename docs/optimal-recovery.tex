@@ -1,0 +1,337 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Optimal recovery from additional real samples}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Real divisor weights}\fancyhead[R]{\small\color{sea}Optimal recovery}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/critical-divisor-weights-lean}
+\newcommand{\file}[1]{\href{\repo/blob/084d79cd19bf2f14e0cb96926bc848d6f28f8f89/DivisorWeights/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\B}{\mathcal B}
+\newcommand{\Z}{\mathcal Z}
+\newcommand{\T}{\mathcal T}
+\newcommand{\V}{\mathrm{TV}}
+\newcommand{\doi}{\href{https://doi.org/10.5281/zenodo.24578863}{Appendix A}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\sffamily RESEARCH NOTE \hfill FOR CRITICAL REVIEW}
+\vspace{1.5em}
+
+\noindent{\LARGE\bfseries\color{ink} Optimal recovery from additional real samples\par}
+\smallskip
+\noindent{\large A Hermite rule and a simultaneous lower bound for divisor weights\par}
+\medskip
+\noindent\textit{Prepared for Brice Pouly by OpenAI Codex (GPT-6).}
+\bigskip
+
+\noindent
+Suppose that a reflected transform is known up to noise $\epsilon$, and that we can also measure $d$ values of the original transform exactly. Where should we place them? In the signed-measure model of \doi\ of Pouly's \emph{Critical divisor weights and the localisation of parity defects}, the best power of $\log(1/\epsilon)$ in the denominator is $4d+1$. The locations are unique up to permutation. At $d=2$, the parameters are $5$ and $15$. They give power nine at a cost of about $21.83$ times the noise in the two extra measurements, if noise is allowed there.
+
+\section{The experiment}
+
+Put $c=1/2$, $R(u)=1-u$. The unknown $D$ is a real signed Borel measure on $[c,1]$ of mass zero with $\norm{D}_{\V}\le1$. Set $D_+=(D+R_*D)/2$. Write
+\[
+ \K(D)=\int -u\dd D,\qquad
+ \B_t(D)=\int -u e^{-tu}\dd D,\qquad
+ \Z_s(D)=\int -u e^{-su}\dd D_+.
+\]
+These are pairings, so any known baseline in an arithmetic reading has already been subtracted. We receive $\Z_s$ to absolute accuracy $\epsilon$ for all real $s\ge0$ and $\B_{2x_i}$ exactly for fixed $x_1,\ldots,x_d>0$. Let $E_x(\epsilon)$ be the infimum over all estimators of the largest possible absolute error in $\K$, taking the supremum over $D$ and all allowed errors.
+
+\begin{theorem}\label{th:main}
+For each positive integer $d$, one can choose $d$ distinct positive nodes with
+\[
+ E_x(\epsilon)\asymp_x \big(\log(1/\epsilon)\big)^{-(4d+1)} .
+\]
+Every fixed choice has a lower bound of this order. The unique maximiser of the exponent in increasing order solves
+\begin{equation}\label{eq:system}
+ x_i=3+4\sum_{j\ne i}\frac{x_i^2}{x_i^2-x_j^2}.
+\end{equation}
+The upper bound uses only positive integer $s$ and a single linear combination of the extra readings. The lower bound allows arbitrary use of the $d$ exact readings separately.
+\end{theorem}
+
+The word \emph{fixed} matters. Allowing a location to approach zero with the noise level would put an exact reading arbitrarily close to the target. All constants below can depend on the fixed design. The lower witnesses belong to the measure class. Realisation as limits of the original arithmetic sums is unknown.
+
+\section{The first odd coefficient}
+
+Use physical weights $\alpha_i$, damped weights $a_i=\alpha_i e^{-x_i}$ and squared nodes $z_i=x_i^2$. Define
+\[
+ b(u)=\sum_i \alpha_i(-ue^{-2x_i u}),\qquad
+ \beta=\sum_i a_i(1-x_i),\qquad G(u)=b(u)+\beta u.
+\]
+Thus $\int G\dd D=\sum_i\alpha_i\B_{2x_i}(D)-\beta\K(D)$. With
+\[
+ J_k=\sum_i a_i z_i^k(x_i-1-2k),
+\]
+differentiation gives $b^{(2k+1)}(c)=4^kJ_k$ for $k\ge0$. In particular $J_0=-\beta$ and $G'(c)=0$. We normalise to $J_0=1$ whenever possible.
+
+\begin{lemma}\label{lem:barrier}
+If all $x_i\ne0$ and $J_1=\cdots=J_{2d-1}=0$, then
+\[
+ J_{2d}=-J_0\prod_i z_i^2 .
+\]
+Repeated nodes and signed weights are allowed.
+\end{lemma}
+\begin{proof}
+The functional $\T(P)=\sum_i a_i((x_i-1)P(z_i)-2z_iP'(z_i))$ takes the value $J_k$ at $X^k$. It annihilates $Q(X)=\prod_i(X-z_i)^2$. Subtract $Q$ from $X^{2d}$ and apply exactness $\T(P)=J_0 P(0)$ below degree $2d$.
+\end{proof}
+\lean{\file{Derivatives} computes the derivatives. \file{Rule} gives the identity at the first missed monomial. \file{Optimal} gives the sharp order for the compensated test.}
+
+\subsection{Why Hermite interpolation selects the nodes}
+
+Suppose first that the $x_i$ are distinct. Let
+\[
+ \ell_i(X)=\prod_{j\ne i}\frac{X-z_j}{z_i-z_j}.
+\]
+For $\deg P<2d$ the Hermite formula is
+\[
+ P(X)=\sum_i\ell_i(X)^2\left\{P(z_i)+(X-z_i)
+ [P'(z_i)-2\ell_i'(z_i)P(z_i)]\right\}.
+\]
+Both sides have identical first-order data at the nodes. Their difference has degree below $2d$ and $d$ double roots. Evaluation at zero and comparison of the coefficients of $P'(z_i)$ and $P(z_i)$ give respectively
+\begin{equation}\label{eq:weights}
+ a_i=\tfrac12\ell_i(0)^2,\qquad x_i-3=4z_i\ell_i'(z_i).
+\end{equation}
+The data can be prescribed independently by the same formula. Thus the identities are necessary and sufficient for $J_0=1$ and cancellation up to $J_{2d-1}$. All weights are positive, and $\ell_i'(z_i)=\sum_{j\ne i}(z_i-z_j)^{-1}$ gives \eqref{eq:system}. By Lemma~\ref{lem:barrier}, $G^{(4d+1)}(c)=-4^{2d}\prod_i x_i^4<0$.
+
+\lean{\file{DoubleRoots}, \file{Hermite} and \file{Stationary} implement this derivation. \file{Rigidity} proves the converse.}
+
+\subsection{Existence, uniqueness and error bars}
+
+On the compact cube $[0,1]^d$ maximise the continuous function
+\[
+ \left(1-\sum_i u_i\right)\left(\prod_i u_i\right)^3
+                 \prod_{i\ne j}|u_i^2-u_j^2|.
+\]
+Its maximum is positive, by taking distinct small positive coordinates. A maximiser has strictly positive distinct coordinates and slack $h=1-\sum_i u_i>0$. Put $x_i=u_i/h$. Vary only $u_i$, replacing it by $hy$ with $h$ fixed. The ratio to the maximum is
+\[
+ (1+x_i-y)(y/x_i)^3\,\ell_i(y^2)^2 .
+\]
+At $y=x_i$ the derivative vanishes. This gives \eqref{eq:weights}. Summing \eqref{eq:system} in pairs also gives $\sum_i x_i=d(2d+1)$.
+
+Write $F_i(x)$ for the right side of \eqref{eq:system}. For two increasing positive vectors $x,y$ take $i$ maximising $x_i/y_i$. Each $x_j/x_i\le y_j/y_i$, and both ratios lie on the same side of $1$ for $j\ne i$. The function $1/(1-t^2)$ increases separately on $(0,1)$ and $(1,\infty)$, so $F_i(x)\le F_i(y)$. If $x$ solves the equations and $|F_i(y)-y_i|\le\delta y_i$ at \emph{every} coordinate, the maximal ratio is at most $1+\delta$. The reverse argument at a minimal ratio gives
+\begin{equation}\label{eq:cert}
+ (1-\delta)y_j\le x_j\le(1+\delta)y_j\qquad(1\le j\le d).
+\end{equation}
+In particular the increasing solution is unique.
+
+\lean{\file{Simplex}, \file{Interaction}, \file{Slice} and \file{Existence} construct a solution. See \file{Trace}, \file{Uniqueness} and \file{Certificate} for the sum, comparison and residual certificate.}
+
+\section{The exponent of every fixed design}
+
+Discard duplicates and use $d$ for the number of distinct nodes. Consider the real matrix $A$ with rows $*,1,\ldots,d$ and columns $k=0,\ldots,2d$ given by
+\[
+ A_{*k}=\ind_{\{k=0\}},\qquad A_{ik}=z_i^k(x_i-1-2k).
+\]
+Write $e_*$ for the first coordinate vector. Let $m$ be the smallest index for which $e_*$ lies in the span of columns $0,\ldots,m$. The index always exists. Indeed, if $\lambda A_{*\cdot}+\sum_i a_i A_{i\cdot}=0$, Lemma~\ref{lem:barrier} gives $J_0=0$, hence $\lambda=0$. Then $\T$ vanishes on polynomials of degree below $2d$. Independent prescription of the derivatives with values zero gives $a_i=0$ for all $i$. Thus $A$ has full row rank.
+
+\begin{theorem}\label{th:all}
+For fixed distinct nodes the exact exponent is $2m+1$, that is,
+\[
+ E_x(\epsilon)\asymp_x\big(\log(1/\epsilon)\big)^{-(2m+1)} .
+\]
+\end{theorem}
+
+For $m>0$ there is a row functional taking value $-1$ at $e_*$ and vanishing on columns of index below $m$. Its other entries are weights $a_i$ with $J_0=1$, $J_1=\cdots=J_{m-1}=0$. The value at column $m$ must be nonzero. In particular $m=2d$ is equivalent to the exactness in \eqref{eq:weights}. This proves the uniqueness assertion of Theorem~\ref{th:main} once Theorem~\ref{th:all} is proved. Duplicated locations cannot help since the readings are exact.
+
+\subsection{Upper bound by an explicit polynomial}
+
+For $m>0$ choose the weights above and put $g=G$, so $\K(D)=\int g\dd D-\sum_i\alpha_i\B_{2x_i}(D)$. For $m=0$ put $g(u)=-u$ and ignore the extra readings. In either case $r=2m+1$ is the first nonzero odd derivative order at $c$. Define $\phi(u)=g(c+|u-c|)$ on $[0,1]$. Reflection gives
+\[
+ \int g\dd D=\int\phi\dd D_+=2\int u\phi(u)\dd D_+.
+\]
+Set $a=(1+e^{-1})/2$, $b_0=(1-e^{-1})/2$. Expand
+$\phi(-\log(a+b_0\cos\theta))$ in a cosine series. It is periodic and piecewise analytic, with continuous derivatives through order $r-1$. Its $r$th derivative has bounded variation. Integrating by parts $r$ times, then once against the derivative measure, gives coefficients $O_g(j^{-r-1})$. Consequently truncation at $N$ has uniform error $O_g(N^{-r})$.
+
+Replacing $\cos(j\theta)$ by the Chebyshev polynomial $T_j((z-a)/b_0)$ gives $P_N(z)=\sum_{k=0}^N p_k z^k$, uniformly approximating $\phi(u)$ at $z=e^{-u}$. The sum of absolute monomial coefficients of the affine argument is $(1+a)/b_0$. The recurrence $T_{j+1}=2XT_j-T_{j-1}$ bounds that of each substituted polynomial by $12^j$, since $2(1+a)/b_0+1<12$. The estimator for the pairing is
+\[
+ -2\sum_{k=1}^N p_k \Z_k^{\rm obs}.
+\]
+Indeed $2\int u\dd D_+=0$ removes the constant. Its error is $O_g(N^{-r}+12^N\epsilon)$. Taking $N=\lfloor\log(1/\epsilon)/(2\log12)\rfloor$ suffices for the upper bound. This direct argument uses the variation bound in the stated experiment.
+
+\section{Hiding all the extra readings}
+
+The lower bound in \doi\ fixes a particular combined observation. Here we vary the amplitude of the same oscillating kernel to satisfy $d$ constraints exactly. The square of the amplitude will be the variable in a Vandermonde matrix. Keeping the kernel common to all columns is important because its moments need only have nonzero limits after scaling.
+
+\subsection{Localised signed measures}
+
+Choose $0\le\eta\in C_c^\infty((1,2))$ nonzero. For $0<b\le1/4$ let $D_{n,b}$ be the pushforward of
+\[
+ K_n(\theta)\frac{\dd\theta}{2\pi},\qquad
+ K_n(\theta)=\sum_{k\ge1}\eta(k/n)\cos(k\theta),\qquad -\pi\le\theta\le\pi ,
+\]
+by $u=c+b|\sin(\theta/2)|$. The measure has mass zero and support in $[c,3/4]$. The trivial bound is $O(n)$. Multiplication of the corresponding complex sum by $(1-e^{\ii\theta})^L$ replaces its coefficients by $L$th differences, with sum of absolute values $O_L(n^{1-L})$. Hence
+\[
+ |K_n(\theta)|\ll_L n(1+n|\theta|)^{-L},\qquad
+ \int|u-c|^j\dd|D_{n,b}|\ll_j n^{-j}
+\]
+including $j=0$.
+
+The reflected exponential test at $s\ge0$ becomes $e^{-sc}\cosh(sb\sin(\theta/2))$. Its derivative in $s$ gives the actual test for $\Z_s$. Both are periodic, holomorphic and bounded uniformly in $s$ on a fixed strip $|\Im\theta|\le\sigma$ with $\frac14\cosh(\sigma/2)<c$. Shifting the Fourier contour yields, for some $\gamma>0$,
+\begin{equation}\label{eq:small}
+ \sup_{s\ge0}|\Z_s(D_{n,b})|\ll e^{-\gamma n}.
+\end{equation}
+The bound follows by summing the geometric tail from frequency $n$ onwards.
+
+Put $M_{j,n}=\int_{-\pi}^{\pi}|\sin(\theta/2)|^j K_n(\theta)\dd\theta/(2\pi)$. Every fixed even power is a trigonometric polynomial, so $M_{j,n}=0$ eventually for even $j$. For each fixed odd $j$,
+\begin{equation}\label{eq:moments}
+ n^j M_{j,n}\longrightarrow
+ \frac{2j!}{2^j\,2\pi\,\ii^{j+1}}\int_1^2\frac{\eta(t)}{t^{j+1}}\dd t\ne0.
+\end{equation}
+Indeed $|\sin(\theta/2)|^j=2^{-j}|\theta|^j(1+O(\theta^2))$ at zero, with an analytic even factor there. The distributional derivative of order $j+1$ on the circle has an atom of mass $2j!/2^j$ at zero and an integrable remainder. The Riemann--Lebesgue lemma gives the Fourier asymptotic, uniform over $n\le k\le2n$ as $n\to\infty$. Evenness identifies the cosine integral with that coefficient. Summing gives the Riemann integral in \eqref{eq:moments}.
+
+\subsection{The simultaneous correction}
+
+Choose distinct $b_0',\ldots,b_{2d}'$ in $(0,1/4]$. For this paragraph write $b_j$ for these amplitudes. Put $p=4d+1$ and define $g_*(u)=u$, $g_i(u)=-e^{x_i}u e^{-2x_i u}$. Form the matrix
+\[
+ Y_{\nu j}(n)=\frac{n^p}{b_j}\int g_\nu\dd D_{n,b_j}\qquad(\nu=*,1,\ldots,d).
+\]
+Taylor expansion at $c$ through degree $p$ yields
+\begin{equation}\label{eq:matrix}
+ Y(n)=A H_n V+E_n,\quad
+ (H_n)_{kk}=c_{k,n}n^{4d-2k},\quad V_{kj}=b_j^{2k},
+ \quad \norm{E_n}=O(n^{-1}),
+\end{equation}
+where $H_n$ is diagonal and
+\[
+ c_{k,n}=\frac{4^k}{(2k+1)!}\,n^{2k+1}M_{2k+1,n}\longrightarrow c_k\ne0 .
+\]
+To see this, $g_\nu^{(2k+1)}(c)=4^k A_{\nu k}$. The even terms vanish and the variation moment of order $p+1$ bounds the remainder. The factors $c_{k,n}$ are shared by all amplitudes.
+
+Choose a right inverse $B$ of $A$ so that $B e_*$ is supported on indices $0,\ldots,m$. This is possible by the definition of $m$, followed by independent choices for the remaining columns. For large $n$ set
+\[
+ W_n=V^{-1}H_n^{-1}B,\qquad T_n=W_n(I+E_nW_n)^{-1}.
+\]
+The matrix $V$ is invertible since the squared amplitudes are distinct. All entries of $H_n^{-1}$ stay bounded by \eqref{eq:moments}, so the last inverse exists and stays bounded. We have $Y(n)T_n=I$ exactly. To retain the better estimate for the first column when $m<2d$, use
+\[
+ T_ne_*=W_ne_* - W_n(I+E_nW_n)^{-1}E_n W_ne_* .
+\]
+It follows that $\norm{T_ne_*}\ll\norm{W_ne_*}\ll n^{-4d+2m}$. This column estimate avoids any need for high-order asymptotics in \eqref{eq:moments}.
+
+Set
+\[
+ D_n=\lambda n^{4d-2m}\sum_{j=0}^{2d}
+       \frac{(T_ne_*)_j}{b_j}\,D_{n,b_j}.
+\]
+The coefficients are bounded, so a fixed sufficiently small $\lambda>0$ gives variation at most one. The mass is zero. Exact multiplication, including the Taylor remainder in $Y$, gives
+\[
+ \B_{2x_i}(D_n)=0\quad(1\le i\le d),\qquad
+ \K(D_n)=-\lambda n^{-(2m+1)} .
+\]
+Equation~\eqref{eq:small} holds with another constant for $D_n$. Take $n=\lceil\gamma^{-1}\log(C/\epsilon)\rceil$ with $C$ large enough. The measures $D_n$ and $-D_n$ both allow the all-zero data vector, including every exact reading. Any estimator must make error at least $\lambda n^{-(2m+1)}$ on one of them. This proves Theorem~\ref{th:all} and completes Theorem~\ref{th:main}.
+
+\lean{\file{Response} proves the row independence and existence of a right inverse. \file{Perturb} and \file{Scales} give convergent exact mixture coefficients at the universal scale $n^p$ with limiting constants $c_k$ in the leading matrix. To apply that version to \eqref{eq:matrix}, multiply $Y$ on the right by $V^{-1}\operatorname{diag}(c_k/c_{k,n})V$, which tends to $I$, then multiply the resulting coefficients by the same matrix. The kernel estimates, the refined first-column argument and the minimax conclusion are written proofs.}
+
+\section{Noise and the original rule}
+
+If the extra errors satisfy $|e_i|\le\epsilon_i$ independently, the exact worst-case contribution to the estimate with a specified combination and $\beta\ne0$ is
+\[
+ \frac{\sum_i|\alpha_i|\epsilon_i}{|\beta|}.
+\]
+The upper bound is the triangle inequality, attained by aligning the signs. If the combination itself has uncertainty $\epsilon_{\rm sum}$, the contribution is $\epsilon_{\rm sum}/|\beta|$. In our normalisation $\beta=-1$. The worst amplification for equal tolerances is therefore
+\[
+ A_d^{\rm H}=\tfrac12\sum_i e^{x_i}\ell_i(0)^2 .
+\]
+The exponent comparison above concerns exact extra readings. Optimising the full error with fixed positive uncertainty in those readings is a different problem.
+
+\subsection{Two locations and a numerical check}
+
+For $d=1$ the location is $t=6$ and $A_1^{\rm H}=e^3/2$. For $d=2$ direct substitution gives
+\[
+ (x_1,x_2)=(5/2,15/2),\quad
+ (a_1,a_2)=\tfrac1{128}(81,1),\quad
+ A_2^{\rm H}=(81e^{5/2}+e^{15/2})/128.
+\]
+The two-node Gauss--Laguerre rule for $x^2e^{-x}\dd x$ uses $x=2,6$ with quadrature weights $3/2,1/2$. Its noise amplification is $(27e^2+e^6)/32=18.84166588\ldots$ and its prescribed combination gives power seven. With the two individual Gaussian readings exact, power seven is still best there. Indeed the two equations $J_0=1$ and $J_1=0$ determine the weights uniquely at these nodes, and the Gaussian choice has $J_2=0$, $J_3\ne0$. The higher power nine uses different locations.
+
+\begin{center}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{rcr@{\qquad\qquad}rcr}
+\hline
+$d$ & Power & $A_d^{\rm H}$ & $d$ & Power & $A_d^{\rm H}$\\
+\hline
+1 & 5 & 10.042768 & 7 & 29 & 89.371582\\
+2 & 9 & 21.834566 & 8 & 33 & 103.795472\\
+3 &13 & 34.465996 & 9 & 37 & 118.418140\\
+4 &17 & 47.652533 & 10& 41 & 133.216212\\
+5 &21 & 61.251348 & 11& 45 & 148.171098\\
+6 &25 & 75.176698 & 12& 49 & 163.267674\\
+\hline
+\end{tabular}
+\end{center}
+
+The \href{\repo/blob/084d79cd19bf2f14e0cb96926bc848d6f28f8f89/scripts/diagnostics.py}{reproduction script} uses Newton iteration to propose rational vectors. It checks the hypotheses of \eqref{eq:cert} with $\delta=10^{-28}$ using fractions. The disjoint intervals then bound each factor in $\ell_i(0)^2$. To enclose $e^{x_i}$, sum the exponential series at each endpoint divided by $128$, bound the tail by its first term times a geometric sum, and raise the resulting positive interval to power $128$ with outward rounding. The \href{\repo/blob/084d79cd19bf2f14e0cb96926bc848d6f28f8f89/docs/diagnostics.json}{full enclosures} support the displayed rounding.
+
+\lean{\file{Noise} proves the deterministic error calculation. \file{Optimal} also checks the two-node identities by exact arithmetic.}
+
+\subsection{A finite proof for the Gaussian design}
+
+One can recover the original order and noise bound directly from the moment equations. This comparison also clarifies the difference between a Gaussian rule at the original nodes and Hermite interpolation at the squared nodes. Let $a_i=v_i/x_i^2$ for the ordinary positive quadrature weights $v_i$. The only identities needed are
+\[
+ \Delta_k=k!-\sum_i a_i x_i^k=0\qquad(2\le k\le2d+1).
+\]
+Write $P(X)=\prod_i(X-x_i)=\sum p_jX^j$ and
+$S(X)=\sum p_j X^{\overline j}$ with $X^{\overline j}=X(X+1)\cdots(X+j-1)$ and empty product one. Since $P(x_i)=0$,
+\[
+ k! S(k+1)=\sum_{j=0}^d p_j\Delta_{k+j}.
+\]
+Taking $2\le k\le d+1$ shows that $S(X)=\prod_{j=3}^{d+2}(X-j)$ by monicity. Now $S(0)=p_0$ and $S(-1)=p_0-p_1$ give $p_1/p_0=-d/3$. The cases $k=0,1$ give $S(1)=p_0\Delta_0+p_1\Delta_1$ and $S(2)=p_0\Delta_1$. Thus
+\[
+ \Delta_1=\frac{2}{(d+1)(d+2)},\quad
+ \Delta_0=\frac{2}{d+2}+\frac d3\Delta_1,\quad
+ \beta=\Delta_1-\Delta_0=-\frac{8d}{3(d+1)(d+2)}.
+\]
+
+For $1\le k\le d$ one has $J_k=(2k+1)\Delta_{2k}-\Delta_{2k+1}=0$. The next two missed moments are determined by taking $k=d+2,d+3$ in the transform. They satisfy
+\[
+ \Delta_{2d+2}=(d+2)!\,d!>0,\qquad
+ \frac{\Delta_{2d+3}}{\Delta_{2d+2}}=(d+3)(d+1)+\sum_i x_i .
+\]
+In particular $J_{d+1}<0$, giving first surviving odd order $2d+3$. Finally positivity and the terms of degrees $2$ through $2d+1$ in the exponential series give $\sum_i a_i e^{x_i}>2d$. The specified rule therefore has gain strictly greater than $3(d+1)(d+2)/4$.
+
+\lean{\file{Factorials}, \file{Roots}, \file{Normalization}, \file{HighMoments} and \file{Laguerre} give this proof assuming the finite moment equations and the specified positivity. The separate Hermite existence proof does not depend on any quadrature theorem.}
+
+\section{Scope of the improvement}
+
+For the arithmetic upper estimate one can also use Pouly's cutoff construction in \doi. Its local error is governed by the first odd derivative of the combined test, because the difference from the smooth extension on the other side of $c$ vanishes to precisely that order. With the boundary estimate and extraction hypotheses of that appendix, inserting the Hermite weights gives the proposed bound
+\[
+ O_d\!\left((1+N)^{-(4d+1)}+e^{2N}\epsilon\right)
+           +\sum_i \alpha_i\epsilon_i
+\]
+in the same order of limits, first $X\to\infty$ with the design and $N$ fixed. One must retain the analytic boundary estimate for distributions. The elementary uniform approximation proof above suffices for measures.
+
+The minimax statement concerns the specified information and error model. It gives no obstruction to an arithmetic method using additional structure. It also leaves open a natural design problem with noise in every channel. For example, the two-node gain increases by about $16\%$ when passing from the prescribed Gaussian combination to the exponent-optimal design. A useful choice at a fixed tolerance would also depend on the constants in the approximation error.
+
+\medskip
+\noindent{\small\color{ink}\textsf{Verification.} The links identify individual modules at the
+\href{\repo/tree/084d79cd19bf2f14e0cb96926bc848d6f28f8f89}{checked proof revision}. See the
+\href{\repo/blob/084d79cd19bf2f14e0cb96926bc848d6f28f8f89/docs/findings.md}{coverage log} for the separate status of the main paper. This note proposes an extension for review. It is not a revised edition of the article.}
+
+\end{document}

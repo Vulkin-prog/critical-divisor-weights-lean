@@ -1,5 +1,7 @@
 # Proof coverage and research log
 
+The [research note](optimal-recovery.pdf) gives a proposed exact exponent for every fixed set of locations. It separates the analytic argument from the machine-checked parts.
+
 The reference is [Zenodo 24578863](https://doi.org/10.5281/zenodo.24578863). Match the entries below with the [source index](concordance.md). The Lean modules are under [DivisorWeights](../DivisorWeights). The root declaration list for comparison is in [comparator.json](../comparator.json). Its 104 entries include intermediate steps and new results.
 
 ## Main paper
